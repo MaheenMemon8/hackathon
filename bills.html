@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bills & Payments</title>
+
+    <link rel="stylesheet" href="bills.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="logo">
+        <span class="logo-icon">
+            <i class="fa-solid fa-handshake-angle"></i>
+        </span>
+
+        <div>
+            <h2>Saylani <span>Sahulat</span></h2>
+            <small>Everyday Services Platform</small>
+        </div>
+    </div>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        <i class="fa-solid fa-bars"></i>
+    </label>
+
+    <nav class="navbar">
+        <a href="./index.html">Home</a>
+        <a href="./services.html">Services</a>
+        <a href="./health.html">Health</a>
+        <a href="./education.html">Education</a>
+        <a href="./bills.html" class="active">Bills</a>
+    </nav>
+
+    <a href="#bill-form" class="header-btn">
+        Pay Bill <i class="fa-solid fa-arrow-right"></i>
+    </a>
+
+</header>
+
+
+<!-- SEARCH SECTION -->
+
+<section class="search-section">
+
+    <div class="search-content">
+
+        <div class="search-heading">
+            <span class="small-heading">SMART BILL MANAGEMENT</span>
+
+            <h1>Find & Manage Your <span>Bills</span></h1>
+
+            <p>
+                Search your utility services and manage your monthly
+                bill information in one convenient place.
+            </p>
+        </div>
+
+        <div class="search-bar">
+
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+            <input
+                type="search"
+                placeholder="Search electricity, gas, internet..."
+                aria-label="Search bill services"
+            >
+
+            <button type="button">
+                Search
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+        <div class="popular-searches">
+            <span>Popular:</span>
+
+            <a href="#categories">Electricity</a>
+            <a href="#categories">Gas</a>
+            <a href="#categories">Internet</a>
+            <a href="#categories">Mobile</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BILL CATEGORIES -->
+
+<section class="categories-section" id="categories">
+
+    <div class="section-heading">
+
+        <span class="section-label">OUR BILLING SERVICES</span>
+
+        <h2>Explore Bill Categories</h2>
+
+        <p>
+            Select a category to view the relevant bill information.
+        </p>
+
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+
+            <div class="category-icon blue">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <h3>Electricity Bills</h3>
+
+            <p>Manage your monthly electricity bill information.</p>
+
+            <a href="#bill-form">
+                Explore Service <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="category-card">
+
+            <div class="category-icon gold">
+                <i class="fa-solid fa-fire-flame-simple"></i>
+            </div>
+
+            <h3>Gas Bills</h3>
+
+            <p>Organize and manage your gas bill details.</p>
+
+            <a href="#bill-form">
+                Explore Service <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="category-card">
+
+            <div class="category-icon teal">
+                <i class="fa-solid fa-wifi"></i>
+            </div>
+
+            <h3>Internet Bills</h3>
+
+            <p>Manage broadband and internet service bills.</p>
+
+            <a href="#bill-form">
+                Explore Service <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="category-card">
+
+            <div class="category-icon purple">
+                <i class="fa-solid fa-droplet"></i>
+            </div>
+
+            <h3>Water Bills</h3>
+
+            <p>Keep your water utility bill information organized.</p>
+
+            <a href="#bill-form">
+                Explore Service <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="category-card">
+
+            <div class="category-icon pink">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+
+            <h3>Mobile Top-ups</h3>
+
+            <p>Manage mobile recharge and top-up information.</p>
+
+            <a href="#bill-form">
+                Explore Service <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="category-card">
+
+            <div class="category-icon dark">
+                <i class="fa-solid fa-building-columns"></i>
+            </div>
+
+            <h3>Other Payments</h3>
+
+            <p>Explore additional supported payment categories.</p>
+
+            <a href="#bill-form">
+                Explore Service <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BILL FORM SECTION -->
+
+<section class="form-section" id="bill-form">
+
+    <div class="section-heading">
+
+        <span class="section-label">BILL MANAGEMENT</span>
+
+        <h2>Bill Payment Information</h2>
+
+        <p>Enter your bill details in the form below.</p>
+
+    </div>
+
+
+    <div class="form-container">
+
+        <div class="form-header">
+
+            <div class="form-title">
+
+                <div class="form-title-icon">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                </div>
+
+                <div>
+                    <h3>Bill Details Form</h3>
+                    <p>Complete all required information</p>
+                </div>
+
+            </div>
+
+            <span class="form-badge">
+                <i class="fa-solid fa-circle"></i>
+                New Request
+            </span>
+
+        </div>
+
+
+        <form action="#" method="get">
+
+            <div class="form-body">
+
+                <h4 class="form-subtitle">
+                    <i class="fa-solid fa-user"></i>
+                    Customer Information
+                </h4>
+
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+
+                        <label>Customer Name *</label>
+
+                        <div class="input-field">
+                            <i class="fa-regular fa-user"></i>
+
+                            <input
+                                type="text"
+                                placeholder="Enter your full name"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Phone Number *</label>
+
+                        <div class="input-field">
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input
+                                type="tel"
+                                placeholder="03XX XXXXXXX"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Email Address</label>
+
+                        <div class="input-field">
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                placeholder="example@gmail.com"
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Bill Category *</label>
+
+                        <div class="input-field">
+                            <i class="fa-solid fa-list"></i>
+
+                            <select required>
+                                <option value="">Select Bill Type</option>
+                                <option>Electricity</option>
+                                <option>Gas</option>
+                                <option>Internet</option>
+                                <option>Water</option>
+                                <option>Mobile Top-up</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-divider"></div>
+
+
+                <h4 class="form-subtitle">
+                    <i class="fa-solid fa-file-invoice"></i>
+                    Bill Information
+                </h4>
+
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+
+                        <label>Company / Provider *</label>
+
+                        <div class="input-field">
+                            <i class="fa-solid fa-building"></i>
+
+                            <select required>
+                                <option value="">Select Provider</option>
+                                <option>MEPCO</option>
+                                <option>LESCO</option>
+                                <option>IESCO</option>
+                                <option>FESCO</option>
+                                <option>SNGPL</option>
+                                <option>SSGC</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Consumer Reference Number *</label>
+
+                        <div class="input-field">
+                            <i class="fa-solid fa-hashtag"></i>
+
+                            <input
+                                type="text"
+                                placeholder="Enter reference number"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Billing Month *</label>
+
+                        <div class="input-field">
+                            <i class="fa-regular fa-calendar"></i>
+
+                            <input type="month" required>
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Due Date</label>
+
+                        <div class="input-field">
+                            <i class="fa-regular fa-calendar-check"></i>
+
+                            <input type="date">
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Bill Amount (PKR) *</label>
+
+                        <div class="input-field">
+                            <i class="fa-solid fa-money-bill-wave"></i>
+
+                            <input
+                                type="number"
+                                min="0"
+                                placeholder="Enter amount"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Payment Method *</label>
+
+                        <div class="input-field">
+                            <i class="fa-solid fa-credit-card"></i>
+
+                            <select required>
+                                <option value="">Select Payment Method</option>
+                                <option>Bank Transfer</option>
+                                <option>Mobile Wallet</option>
+                                <option>Cash Payment</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group full-width">
+
+                        <label>Additional Message</label>
+
+                        <textarea
+                            rows="4"
+                            placeholder="Write additional information here..."
+                        ></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-notice">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <p>
+                        Please review your information carefully before
+                        submitting the form.
+                    </p>
+
+                </div>
+
+
+                <div class="form-actions">
+
+                    <button type="reset" class="reset-btn">
+                        <i class="fa-solid fa-rotate-left"></i>
+                        Reset Form
+                    </button>
+
+                    <button type="submit" class="submit-btn">
+                        Submit Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- BILL TABLE -->
+
+<section class="table-section">
+
+    <div class="section-heading">
+
+        <span class="section-label">BILL RECORDS</span>
+
+        <h2>Bill Information Overview</h2>
+
+        <p>Example layout of bill records and their payment status.</p>
+
+    </div>
+
+
+    <div class="table-container">
+
+        <div class="table-top">
+
+            <h3>
+                <i class="fa-solid fa-table-list"></i>
+                Recent Bill Records
+            </h3>
+
+            <span>Sample Data</span>
+
+        </div>
+
+
+        <div class="table-scroll">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Bill Type</th>
+                        <th>Provider</th>
+                        <th>Reference No.</th>
+                        <th>Billing Month</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td><i class="fa-solid fa-bolt table-icon"></i> Electricity</td>
+                        <td>MEPCO</td>
+                        <td>XXXX-XXXX</td>
+                        <td>Sample Month</td>
+                        <td>PKR 0</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+
+                    <tr>
+                        <td><i class="fa-solid fa-wifi table-icon"></i> Internet</td>
+                        <td>Internet Provider</td>
+                        <td>XXXX-XXXX</td>
+                        <td>Sample Month</td>
+                        <td>PKR 0</td>
+                        <td><span class="status paid">Paid</span></td>
+                    </tr>
+
+                    <tr>
+                        <td><i class="fa-solid fa-fire-flame-simple table-icon"></i> Gas</td>
+                        <td>SNGPL</td>
+                        <td>XXXX-XXXX</td>
+                        <td>Sample Month</td>
+                        <td>PKR 0</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <p class="sample-note">
+        * These are sample records for design purposes only.
+    </p>
+
+</section>
+
+
+<!-- SECURITY SECTION -->
+
+<section class="security-section">
+
+    <div class="security-icon">
+        <i class="fa-solid fa-shield-halved"></i>
+    </div>
+
+    <div class="security-text">
+
+        <h3>Secure & Simple Bill Management</h3>
+
+        <p>
+            Always verify your bill reference number and payment
+            information before proceeding.
+        </p>
+
+    </div>
+
+    <a href="#bill-form">
+        Get Started <i class="fa-solid fa-arrow-right"></i>
+    </a>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section class="faq-section">
+
+    <div class="section-heading">
+
+        <span class="section-label">HELP CENTER</span>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <p>Find answers to common bill management questions.</p>
+
+    </div>
+
+
+    <div class="faq-container">
+
+        <details>
+            <summary>
+                How can I submit my bill information?
+                <i class="fa-solid fa-plus"></i>
+            </summary>
+
+            <p>
+                Complete the bill form with the required details
+                and select the Submit Details button.
+            </p>
+        </details>
+
+
+        <details>
+            <summary>
+                What is a consumer reference number?
+                <i class="fa-solid fa-plus"></i>
+            </summary>
+
+            <p>
+                It is a unique identification number printed
+                on your utility bill.
+            </p>
+        </details>
+
+
+        <details>
+            <summary>
+                Which bill categories are available?
+                <i class="fa-solid fa-plus"></i>
+            </summary>
+
+            <p>
+                The page includes electricity, gas, internet,
+                water, mobile top-ups and other payments.
+            </p>
+        </details>
+
+
+        <details>
+            <summary>
+                Does this page process real payments?
+                <i class="fa-solid fa-plus"></i>
+            </summary>
+
+            <p>
+                No. This is a front-end demonstration.
+                Real payments require a secure backend
+                and payment service integration.
+            </p>
+        </details>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-about">
+
+            <h2>Saylani <span>Sahulat</span></h2>
+
+            <p>
+                Making everyday services simple, convenient
+                and accessible through one platform.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="health.html">Health</a>
+            <a href="eduction.html">Education</a>
+            <a href="bills.html">Bills</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Bill Services</h3>
+
+            <a href="#categories">Electricity Bills</a>
+            <a href="#categories">Gas Bills</a>
+            <a href="#categories">Internet Bills</a>
+            <a href="#categories">Water Bills</a>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Contact Information</h3>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                info@saylaniwelfare.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-globe"></i>
+                Saylani Sahulat Platform
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>© 2026 Saylani Sahulat. All Rights Reserved.</p>
+
+        <div>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
